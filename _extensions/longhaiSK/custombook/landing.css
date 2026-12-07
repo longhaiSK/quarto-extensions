@@ -7,7 +7,10 @@
 #quarto-sidebar-glass,
 #quarto-margin-sidebar,
 #sidebar-resizer,
-.quarto-btn-toggle {
+.quarto-btn-toggle,
+/* the floating "contents of this chapter" button of narrow screens would open the
+   hidden sidebar; body raises it above bookstyles.css's #tb-contents rule */
+body #tb-contents {
   display: none !important;
 }
 
